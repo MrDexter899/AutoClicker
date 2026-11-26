@@ -78,7 +78,7 @@ public class MainActivity extends Activity {
         pointsBox = new LinearLayout(this); pointsBox.setOrientation(LinearLayout.VERTICAL);
         l.addView(pointsBox);
 
-        // initial per-point values: saved v5 fields, or migrate the old v4 typed list
+        // initial per-point values: saved per-point fields, or migrate the old typed delay list
         String[] initMin = null, initMax = null;
         String sMin = sp.getString("perMin", null);
         if (sMin != null) {
