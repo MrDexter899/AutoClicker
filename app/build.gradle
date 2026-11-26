@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
     compileSdk 33
     defaultConfig {
-        applicationId "com.example.autoclicker"
+        applicationId "io.github.mrdexter899.autoclicker"
         minSdk 24
         targetSdk 33
         versionCode 5

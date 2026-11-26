@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.autoclicker" android:versionCode="3" android:versionName="3.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.autoclicker">
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-    <application android:label="Auto Clicker" android:icon="@android:drawable/ic_menu_compass" android:theme="@android:style/Theme.Material.Light.DarkActionBar">
+    <application android:label="Auto Clicker" android:icon="@mipmap/ic_launcher" android:theme="@android:style/Theme.Material.Light.DarkActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

@@ -2,6 +2,8 @@
 
 A simple Android auto clicker with a floating control panel. Built for games that allow auto clicking: every tap is randomized so the pattern never looks robotic.
 
+Open source under GPL-3.0, offline by design: no internet permission, no ads, no tracking.
+
 ## Features
 
 - Works through an Accessibility Service with a floating panel in two rows.
@@ -18,14 +20,18 @@ A simple Android auto clicker with a floating control panel. Built for games tha
 
 ## Build
 
-Standard Gradle project (Android Gradle Plugin 7.4.2, compileSdk 33):
+Standard Gradle project (Android Gradle Plugin 7.4.2, compileSdk 33), with the Gradle wrapper included:
 
 ```
 ./gradlew assembleRelease
 ```
 
-The release APK must be signed before installing.
+The release APK must be signed before installing. The signing keystore is private and not part of this repository.
 
 ## Download
 
 Pre-built APKs are on the [Releases](../../releases) page.
+
+## License
+
+GNU General Public License v3.0. See [LICENSE](LICENSE).
