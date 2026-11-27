@@ -1,5 +1,6 @@
 plugins { id 'com.android.application' }
 android {
+    namespace 'io.github.mrdexter899.autoclicker'
     compileSdk 33
     defaultConfig {
         applicationId "io.github.mrdexter899.autoclicker"
